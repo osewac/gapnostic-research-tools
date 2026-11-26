@@ -1,0 +1,10 @@
+{
+  "name": "gapnostic-research-tools",
+  "description": "Five free research tools for postgraduate researchers: Topic Check, Topic Breakdown, Literature Matrix, Gap Finder and Methodology Options. Real papers with links; AI can be wrong.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Gapnostic (Kairos Solutions)",
+    "url": "https://gapnostic.com"
+  },
+  "homepage": "https://gapnostic.com/tools/"
+}
